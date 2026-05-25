@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  feed.xml  –  Sample content feed
+  Host this file at the HTTPS URL you set in HomeScene.brs
+  (m.feedTask.feedUrl).
+
+  Each <item> maps to one card in the channel RowList.
+  Items sharing the same <category> are grouped into one row.
+
+  Supported <streamFormat> values:
+    mp4   – standard MP4 video (H.264 + AAC)
+    hls   – HTTP Live Streaming (M3U8 playlist)
+    mp3   – audio-only MP3
+    smooth – Microsoft Smooth Streaming (rare)
+-->
+<feed>
+
+  <!-- ===================================================== -->
+  <!--  VIDEOS row                                           -->
+  <!-- ===================================================== -->
+
+  <item>
+    <title>Big Buck Bunny</title>
+    <url>https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4</url>
+    <streamFormat>mp4</streamFormat>
+    <description>A large and lovable rabbit deals with bullying.</description>
+    <category>Videos</category>
+    <hdPosterUrl>https://peach.blender.org/wp-content/uploads/bbb-splash.png</hdPosterUrl>
+    <duration>596</duration>
+    <releaseDate>2008-04-10</releaseDate>
+  </item>
+
+  <item>
+    <title>Elephant Dream</title>
+    <url>https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4</url>
+    <streamFormat>mp4</streamFormat>
+    <description>The world's first open-source movie.</description>
+    <category>Videos</category>
+    <hdPosterUrl>https://orange.blender.org/wp-content/uploads/2007/08/elephants-dream-splash.jpg</hdPosterUrl>
+    <duration>654</duration>
+    <releaseDate>2006-03-24</releaseDate>
+  </item>
+
+  <item>
+    <title>Tears of Steel</title>
+    <url>https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4</url>
+    <streamFormat>mp4</streamFormat>
+    <description>Humans and robots clash in a desperate battle.</description>
+    <category>Videos</category>
+    <hdPosterUrl>https://mango.blender.org/wp-content/uploads/2013/05/01_thom_celia_bridge.jpg</hdPosterUrl>
+    <duration>734</duration>
+    <releaseDate>2012-09-26</releaseDate>
+  </item>
+
+  <!-- ===================================================== -->
+  <!--  AUDIO row                                            -->
+  <!-- ===================================================== -->
+
+  <item>
+    <title>Sample Audio Track 1</title>
+    <url>https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3</url>
+    <streamFormat>mp3</streamFormat>
+    <description>A royalty-free demo audio track.</description>
+    <category>Audio</category>
+    <hdPosterUrl>https://via.placeholder.com/600x400/1a1a2e/ffffff?text=Audio+Track+1</hdPosterUrl>
+    <duration>372</duration>
+  </item>
+
+  <item>
+    <title>Sample Audio Track 2</title>
+    <url>https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3</url>
+    <streamFormat>mp3</streamFormat>
+    <description>A second royalty-free demo track.</description>
+    <category>Audio</category>
+    <hdPosterUrl>https://via.placeholder.com/600x400/1a1a2e/ffffff?text=Audio+Track+2</hdPosterUrl>
+    <duration>360</duration>
+  </item>
+
+  <!-- ===================================================== -->
+  <!--  HLS STREAMS row (add your own live or VOD streams)  -->
+  <!-- ===================================================== -->
+
+  <item>
+    <title>Apple HLS Sample</title>
+    <url>https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_4x3/bipbop_4x3_variant.m3u8</url>
+    <streamFormat>hls</streamFormat>
+    <description>Apple's HLS reference test stream.</description>
+    <category>Streams</category>
+    <hdPosterUrl>https://via.placeholder.com/600x400/0f3460/ffffff?text=HLS+Stream</hdPosterUrl>
+  </item>
+
+</feed>
