@@ -1,0 +1,11 @@
+{% assign item = include.item %}
+  <item>
+    <title>{{ item.title }}</title>
+    <url>{{ item.url }}</url>
+    <streamFormat>{{ item.streamFormat }}</streamFormat>
+    <description>{{ item.description }}</description>
+    <category>{{ item.category }}</category>
+    <hdPosterUrl>{{ item.hdPosterUrl }}</hdPosterUrl>
+    <duration>{{ item.duration }}</duration>
+    <releaseDate>{{ item.releaseDate }}</releaseDate>
+  </item>
